@@ -1,6 +1,6 @@
 Lectio: Pray like the Fathers is a guided prayer companion that helps you practice Lectio Divina, an ancient method of praying with Scripture that has been used by saints and spiritual masters for centuries.
 
-For Support please email:octave.resolve.0g@icloud.com
+For all support requests please email: octave.resolve.0g@icloud.com
 
 FEATURES:
 • Step-by-step guidance through Lectio Divina prayer
