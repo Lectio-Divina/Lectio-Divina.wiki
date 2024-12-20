@@ -1,0 +1,1 @@
+Version 1.1 is live: Added Spanish Support and updated some visual elements for a cleaner UI.
