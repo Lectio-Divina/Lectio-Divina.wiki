@@ -1,4 +1,4 @@
-Privacy Policy for Lectio: Pray like the Fathers and Lectio: Prayer Timer
+Privacy Policy for **Lectio: Pray like the Fathers** and **Lectio: Prayer Timer**
 
 Last Updated: December 16, 2024
 
