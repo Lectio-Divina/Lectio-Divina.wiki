@@ -1,4 +1,4 @@
-Privacy Policy for **Lectio: Pray like the Fathers** and **Lectio: Prayer Timer**
+Privacy Policy for **Divine Breath: Lectio-Divina Prayer Timer:**
 
 Last Updated: December 16, 2024
 
@@ -11,18 +11,11 @@ Data Collection and Storage
 • We do not use analytics
 • We do not require account creation
 • We do not store your data on our servers
-• All journal entries are stored locally on your device only
 • We have no access to your journal entries
 • We do not collect or store your prayer content
 
-Local Storage
-• Journal entries are saved only on your device
-• Backups are controlled entirely by you
-• App settings are stored locally on your device
-• No data is synchronized with our servers
-
 Browser Functionality
-• The browser feature simply opens websites
+• The link feature simply opens websites
 • We do not track browsing history
 • We do not store any browser data
 • We have no access to your browsing activity
@@ -32,13 +25,7 @@ Third-Party Websites
 • We are not responsible for the privacy practices of third-party websites
 • We recommend reviewing the privacy policies of any websites you visit
 
-Notifications
-• Notifications are scheduled locally on your device
-• We do not collect or transmit notification data
-• Notification preferences are stored only on your device
-
 Data Protection
-• Your journal entries never leave your device unless you explicitly export them
 • We have no ability to access your content
 • We cannot and do not share your data with anyone
 
@@ -59,6 +46,5 @@ While we welcome users from the EU, we do not collect any personal data that wou
 
 Data Deletion
 If you wish to delete all data associated with the app, you can:
-1. Delete all journal entries using the Advanced Settings
-2. Uninstall the app
+1. Uninstall the app
 This will remove all local data associated with the app from your device.
