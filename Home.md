@@ -1,5 +1,5 @@
-## **Lectio: Pray like the Fathers** 
-## **Lectio: Prayer Timer** 
+## **Lectio Divina Prayer Timer: Divine Breath** 
+
 
 A guided prayer companion that helps you practice Lectio Divina, an ancient method of praying with Scripture that has been used by saints and spiritual masters for centuries.
 
@@ -8,25 +8,19 @@ For all support requests please email: octave.resolve.0g@icloud.com
 FEATURES:
 • Step-by-step guidance through Lectio Divina prayer
 • Built-in timer to help you stay focused
-• Integrated web browser for Scripture readings
-• Personal prayer journal
-• Daily prayer streak tracking
+• Integrated links for Scripture readings
 • Dark mode support
-• Silent mode for quiet prayer
 • Customizable step duration
-• Daily prayer reminders
 • Journal backup and export options
 
 WHAT IS LECTIO DIVINA?
 Lectio Divina ("Divine Reading") is a traditional way of praying with Scripture passed down from the early Church Fathers. This app guides you through five simple steps:
 
-1. Silencio - Prepare your heart in silence
-2. Lectio - Read Scripture slowly and reverently
-3. Meditatio - Meditate on God's Word
-4. Oratio - Respond to God in prayer
-5. Contemplatio - Rest in God's presence
+1. Lectio - Read Scripture slowly and reverently
+2. Meditatio - Meditate on God's Word
+3. Oratio - Respond to God in prayer
+4. Contemplatio - Rest in God's presence
 
-The app concludes with a journaling step where you can record your thoughts and prayers.
 
 Perfect for:
 • Daily prayer routine
